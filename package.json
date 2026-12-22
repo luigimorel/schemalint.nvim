@@ -1,0 +1,10 @@
+{
+  "name": "schemalint.nvim",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Neovim adapter for the schemalint PostgreSQL schema linter",
+  "license": "MIT",
+  "dependencies": {
+    "schemalint": "github:kristiandupont/schemalint"
+  }
+}
