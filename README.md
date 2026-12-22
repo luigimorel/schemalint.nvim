@@ -8,7 +8,7 @@ This plugin intentionally targets PostgreSQL only. It does not implement a secon
 
 - Neovim 0.9+
 - Node.js and npm
-- A `.schemalintrc.js` file in the project root, configured for PostgreSQL
+- A `.schemalintrc.js`, or `.schemalintrc.cjs`,or a `.schemalintrc.json` file in the project root, configured for PostgreSQL
 
 The upstream `schemalint` CLI is declared as an npm dependency in this plugin's
 `package.json`. You do not need to install it separately in every project.
@@ -19,7 +19,7 @@ PostgreSQL-compatible derivatives may work when they expose the PostgreSQL wire 
 
 ```lua
 {
-  "your-username/schemalint.nvim",
+  "luigimorel/schemalint.nvim",
   build = "./install.sh",
   ft = { "sql", "pgsql" },
   config = function()
@@ -39,7 +39,7 @@ runs the build step again when needed.
 For manual installation from a clone:
 
 ```sh
-git clone https://github.com/your-username/schemalint.nvim   ~/.local/share/nvim/lazy/schemalint.nvim
+git clone https://github.com/luigimorel/schemalint.nvim   ~/.local/share/nvim/lazy/schemalint.nvim
 cd ~/.local/share/nvim/lazy/schemalint.nvim
 ./install.sh
 ```
