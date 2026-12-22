@@ -5,6 +5,6 @@
   "description": "Neovim adapter for the schemalint PostgreSQL schema linter",
   "license": "MIT",
   "dependencies": {
-    "schemalint": "github:kristiandupont/schemalint"
+    "schemalint": "2.3.3"
   }
 }
