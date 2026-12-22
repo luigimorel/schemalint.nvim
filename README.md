@@ -2,6 +2,8 @@
 
 A small Neovim client for [schemalint](https://github.com/kristiandupont/schemalint), the PostgreSQL database-schema linter.
 
+![a screenshot of the diagnostics window](./screenshot.png)
+
 This plugin intentionally targets PostgreSQL only. It does not implement a second linter or introspection engine: it invokes the project's installed `schemalint` CLI and translates its findings into Neovim diagnostics and quickfix entries.
 
 ## Requirements
